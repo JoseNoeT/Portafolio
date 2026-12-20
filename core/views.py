@@ -24,7 +24,7 @@ logger = logging.getLogger(__name__)
 
 def home(request):
     projects = Project.objects.all().order_by('-updated_at')
-    cv_path = 'docs/CV_Jose_Noe.pdf'
+    cv_path = 'docs/CV_Jose_Noe_publico.pdf'
     cv_url = static(cv_path) if finders.find(cv_path) else None
     return render(request, 'home.html', {'projects': projects, 'cv_url': cv_url})
 
