@@ -9,6 +9,24 @@
 <link rel="stylesheet" href="{% static 'css/generated/home-base.css' %}?v=1">
 <link id="swiper-css" rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
 <link rel="stylesheet" href="{% static 'css/generated/home-page.css' %}?v=1">
+<style>
+@media (max-width: 767px) {
+  body.home-page .hero--home .hero-story__content p {
+    font-size: 1rem !important;
+    line-height: 1.45 !important;
+  }
+  body.home-page .hero--home .hero-buttons {
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    gap: 10px;
+  }
+  body.home-page .hero--home .hero-buttons .btn {
+    min-height: 48px !important;
+    font-size: 1rem !important;
+    width: 100%;
+  }
+}
+</style>
 {% endblock %}
 
 {% block footer %}{% include "partials/footer.html" with bundled_footer_css=True %}{% endblock %}
@@ -26,5 +44,5 @@
 {% endblock %}
 
 {% block extra_js %}
-<script type="module" src="{% static 'js/pages/home/index.js' %}?v=7.3"></script>
+<script type="module" src="{% static 'js/pages/home/index.js' %}?v=7.4"></script>
 {% endblock %}    
