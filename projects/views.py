@@ -52,7 +52,7 @@ def list_projects(request):
     for project in projects:
         for technology in project.tech_list:
             technologies.setdefault(technology.casefold(), technology)
-    cv_path = 'docs/CV_Jose_Noe.pdf'
+    cv_path = 'docs/CV_Jose_Noe_publico.pdf'
     return render(request, "projects/list.html", {
         'projects': projects, 'project_categories': categories,
         'project_technologies': sorted(technologies.values(), key=str.casefold),
