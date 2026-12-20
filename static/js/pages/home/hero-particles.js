@@ -21,7 +21,7 @@ function loadP5() {
 export function initHomeHeroParticles() {
   const api = window.AppAnimations || {};
   if (!api.onReady || !api.initHeroParticles) return;
-  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  if (matchMedia("(max-width: 767px), (prefers-reduced-motion: reduce)").matches) return;
 
   api.onReady(() => {
     const start = async () => {
